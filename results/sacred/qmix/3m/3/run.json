@@ -1,0 +1,111 @@
+{
+  "artifacts": [],
+  "command": "my_main",
+  "experiment": {
+    "base_dir": "/root/lyba/epymarl/src",
+    "dependencies": [
+      "numpy==2.2.6",
+      "pyyaml==5.3.1",
+      "sacred==0.8.7",
+      "torch==2.5.1+cu121"
+    ],
+    "mainfile": "main.py",
+    "name": "pymarl",
+    "repositories": [
+      {
+        "commit": "d905e55941786f7541b47cfd417ec01974567486",
+        "dirty": true,
+        "url": "https://github.com/uoe-agents/epymarl.git"
+      },
+      {
+        "commit": "d905e55941786f7541b47cfd417ec01974567486",
+        "dirty": true,
+        "url": "https://github.com/uoe-agents/epymarl.git"
+      },
+      {
+        "commit": "d905e55941786f7541b47cfd417ec01974567486",
+        "dirty": true,
+        "url": "https://github.com/uoe-agents/epymarl.git"
+      }
+    ],
+    "sources": [
+      [
+        "main.py",
+        "_sources/main_ad67730d07145acedcce6be9cd9ee827.py"
+      ],
+      [
+        "run.py",
+        "_sources/run_d4b31b86832bde9c9a18379dcd4a8869.py"
+      ],
+      [
+        "utils/logging.py",
+        "_sources/logging_74fcddbb2a7466c15621f7efd9a02e1f.py"
+      ]
+    ]
+  },
+  "heartbeat": "2026-12-15T12:26:45.424254",
+  "host": {
+    "ENV": {},
+    "cpu": "Intel(R) Xeon(R) Silver 4110 CPU @ 2.10GHz",
+    "gpus": {
+      "driver_version": "535.129.03",
+      "gpus": [
+        {
+          "model": "Tesla V100-SXM2-32GB",
+          "persistence_mode": false,
+          "total_memory": 32768
+        }
+      ]
+    },
+    "hostname": "LAB_VM",
+    "os": [
+      "Linux",
+      "Linux-5.15.0-91-generic-x86_64-with-glibc2.35"
+    ],
+    "python_version": "3.10.22"
+  },
+  "meta": {
+    "command": "my_main",
+    "config_updates": {
+      "env_args": {
+        "map_name": "3m"
+      },
+      "t_max": 2050000
+    },
+    "named_configs": [],
+    "options": {
+      "--beat-interval": null,
+      "--capture": null,
+      "--comment": null,
+      "--debug": false,
+      "--enforce_clean": false,
+      "--file_storage": null,
+      "--force": false,
+      "--help": false,
+      "--id": null,
+      "--loglevel": null,
+      "--mongo_db": null,
+      "--name": null,
+      "--pdb": false,
+      "--print-config": false,
+      "--priority": null,
+      "--queue": false,
+      "--s3": null,
+      "--sql": null,
+      "--tiny_db": null,
+      "--unobserved": false,
+      "COMMAND": null,
+      "UPDATE": [
+        "env_args.map_name=3m",
+        "t_max=2050000"
+      ],
+      "help": false,
+      "with": true
+    }
+  },
+  "resources": [],
+  "result": null,
+  "start_time": "2026-12-15T01:51:25.486090",
+  "status": "COMPLETED",
+  "stop_time": "2026-12-15T12:26:45.301591"
+}

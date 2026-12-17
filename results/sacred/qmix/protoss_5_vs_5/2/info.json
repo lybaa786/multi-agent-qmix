@@ -1,0 +1,158 @@
+{
+  "battle_won_mean": [
+    0.0,
+    0.0
+  ],
+  "battle_won_mean_T": [
+    60,
+    10109
+  ],
+  "dead_allies_mean": [
+    5.0,
+    5.0
+  ],
+  "dead_allies_mean_T": [
+    60,
+    10109
+  ],
+  "dead_enemies_mean": [
+    0.0,
+    0.4245810055865922
+  ],
+  "dead_enemies_mean_T": [
+    60,
+    10109
+  ],
+  "ep_length_mean": [
+    60.0,
+    56.13966480446928
+  ],
+  "ep_length_mean_T": [
+    60,
+    10109
+  ],
+  "epsilon": [
+    1.0,
+    0.80905
+  ],
+  "epsilon_T": [
+    60,
+    10109
+  ],
+  "grad_norm": [
+    2.153064250946045,
+    1.3054274320602417
+  ],
+  "grad_norm_T": [
+    1876,
+    11888
+  ],
+  "loss": [
+    1.4246505498886108,
+    0.7688327431678772
+  ],
+  "loss_T": [
+    1876,
+    11888
+  ],
+  "q_taken_mean": [
+    -0.02012734484316698,
+    0.03055188535899347
+  ],
+  "q_taken_mean_T": [
+    1876,
+    11888
+  ],
+  "return_mean": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 3.6036585365853657
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 5.20874778580188
+    }
+  ],
+  "return_mean_T": [
+    60,
+    10109
+  ],
+  "return_std": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 0.0
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 2.475332344941805
+    }
+  ],
+  "return_std_T": [
+    60,
+    10109
+  ],
+  "target_mean": [
+    0.033698876224347016,
+    0.03817700569633731
+  ],
+  "target_mean_T": [
+    1876,
+    11888
+  ],
+  "td_error_abs": [
+    0.6751910439432303,
+    0.5781062562109597
+  ],
+  "td_error_abs_T": [
+    1876,
+    11888
+  ],
+  "test_battle_won_mean": [
+    0.0
+  ],
+  "test_battle_won_mean_T": [
+    60
+  ],
+  "test_dead_allies_mean": [
+    5.0
+  ],
+  "test_dead_allies_mean_T": [
+    60
+  ],
+  "test_dead_enemies_mean": [
+    0.84
+  ],
+  "test_dead_enemies_mean_T": [
+    60
+  ],
+  "test_ep_length_mean": [
+    54.09
+  ],
+  "test_ep_length_mean_T": [
+    60
+  ],
+  "test_return_mean": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 3.5958130081300816
+    }
+  ],
+  "test_return_mean_T": [
+    60
+  ],
+  "test_return_std": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 2.5968767311951746
+    }
+  ],
+  "test_return_std_T": [
+    60
+  ]
+}
