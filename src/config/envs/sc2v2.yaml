@@ -1,6 +1,8 @@
 env: "sc2v2"
 
 env_args:
+  shaping_beta: 0.0 # reward shaping strength, 0 = off
+  shaping_gamma: 0.99 # should match gamma in default.yaml
   map_name: null
   time_limit: 150
 

@@ -4,6 +4,7 @@ import yaml
 from smacv2.env.starcraft2.wrapper import StarCraftCapabilityEnvWrapper
 
 from .multiagentenv import MultiAgentEnv
+from .reward_shaping import PotentialShaper
 
 
 SMACv2_CONFIG_DIR = Path(__file__).parent.parent / "config" / "envs" / "smacv2_configs"
@@ -23,12 +24,18 @@ def load_scenario(map_name, **kwargs):
 
 class SMACv2Wrapper(MultiAgentEnv):
     def __init__(self, map_name, seed, **kwargs):
+        # reward shaping settings (beta=0 means off); removed before SMAC sees them
+        self.shaper = PotentialShaper(
+            beta=kwargs.pop("shaping_beta", 0.0),
+            gamma=kwargs.pop("shaping_gamma", 0.99),
+        )
         self.env = load_scenario(map_name, seed=seed, **kwargs)
         self.episode_limit = self.env.episode_limit
 
     def step(self, actions):
         """Returns obss, reward, terminated, truncated, info"""
         rews, terminated, info = self.env.step(actions)
+        rews = self.shaper.shape(self.env, rews, terminated)
         obss = self.get_obs()
         truncated = False
         return obss, rews, terminated, truncated, info
@@ -68,6 +75,7 @@ class SMACv2Wrapper(MultiAgentEnv):
         if seed is not None:
             self.env.seed(seed)
         obss, _ = self.env.reset()
+        self.shaper.reset(self.env)
         return obss, {}
 
     def render(self):

@@ -1,0 +1,10 @@
+map,version,final_steps,final_win_rate,best_win_rate,last5_mean
+5m_vs_6m,Plain QMIX,2000418,0.032,0.096,0.028
+5m_vs_6m,Tuned QMIX,2000415,0.152,0.180,0.141
+5m_vs_6m,Tuned + shaping (beta=2),2000405,0.320,0.356,0.302
+3s5z_vs_3s6z,Plain QMIX,2000861,0.000,0.004,0.000
+3s5z_vs_3s6z,Tuned QMIX,2001651,0.852,0.858,0.835
+3s5z_vs_3s6z,Tuned + shaping (beta=2),2001414,0.928,0.928,0.904
+protoss_5_vs_5,Plain QMIX,2001366,0.274,0.280,0.275
+protoss_5_vs_5,Tuned QMIX,2001094,0.474,0.508,0.488
+protoss_5_vs_5,Tuned + shaping (beta=2),2001506,0.446,0.446,0.428
