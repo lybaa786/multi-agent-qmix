@@ -1,0 +1,1976 @@
+/root/anaconda3/envs/qmix/lib/python3.10/site-packages/sacred/dependencies.py:11: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/root/lyba/epymarl_pos05/src/envs/gymma.py:16: UserWarning: PettingZoo is not installed, so these environments will not be available! To install, run `pip install pettingzoo`
+  warnings.warn(
+/root/lyba/epymarl_pos05/src/envs/gymma.py:23: UserWarning: VMAS is not installed, so these environments will not be available! To install, run `pip install 'vmas[gymnasium]'`
+  warnings.warn(
+[DEBUG 01:56:11] git.cmd Popen(['git', 'version'], cwd=/root/lyba/epymarl_pos05, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:56:11] git.cmd Popen(['git', 'version'], cwd=/root/lyba/epymarl_pos05, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:56:11] git.util sys.platform='linux', git_executable='git'
+[DEBUG 01:56:11] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/root/lyba/epymarl_pos05, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:56:11] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/root/lyba/epymarl_pos05, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:56:11] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/root/lyba/epymarl_pos05, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:56:11] git.util sys.platform='linux', git_executable='git'
+[DEBUG 01:56:11] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/root/lyba/epymarl_pos05, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:56:11] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/root/lyba/epymarl_pos05, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:56:11] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/root/lyba/epymarl_pos05, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 01:56:11] git.util sys.platform='linux', git_executable='git'
+[DEBUG 01:56:11] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/root/lyba/epymarl_pos05, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:56:11] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/root/lyba/epymarl_pos05, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 01:56:11] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/root/lyba/epymarl_pos05, stdin=<valid stream>, shell=False, universal_newlines=False)
+[INFO 01:56:11] root Saving to FileStorageObserver in results/sacred.
+[DEBUG 01:56:12] pymarl Using capture mode "fd"
+[INFO 01:56:12] pymarl Running command 'my_main'
+[INFO 01:56:12] pymarl Started run with ID "2"
+[DEBUG 01:56:12] pymarl Starting Heartbeat
+[DEBUG 01:56:12] my_main Started
+[INFO 01:56:12] my_main Experiment Parameters:
+[INFO 01:56:12] my_main 
+
+{   'action_selector': 'epsilon_greedy',
+    'add_value_last_step': True,
+    'agent': 'rnn',
+    'agent_output_type': 'q',
+    'batch_size': 32,
+    'batch_size_run': 1,
+    'buffer_cpu_only': True,
+    'buffer_size': 5000,
+    'checkpoint_path': '',
+    'common_reward': True,
+    'double_q': True,
+    'env': 'sc2',
+    'env_args': {   'continuing_episode': False,
+                    'debug': False,
+                    'difficulty': '7',
+                    'game_version': None,
+                    'heuristic_ai': False,
+                    'heuristic_rest': False,
+                    'map_name': '3s5z_vs_3s6z',
+                    'move_amount': 2,
+                    'obs_all_health': True,
+                    'obs_instead_of_state': False,
+                    'obs_last_action': False,
+                    'obs_own_health': True,
+                    'obs_pathing_grid': False,
+                    'obs_terrain_height': False,
+                    'obs_timestep_number': False,
+                    'replay_dir': '',
+                    'replay_prefix': '',
+                    'reward_death_value': 10,
+                    'reward_defeat': 0,
+                    'reward_negative_scale': 0.5,
+                    'reward_only_positive': True,
+                    'reward_scale': True,
+                    'reward_scale_rate': 20,
+                    'reward_sparse': False,
+                    'reward_win': 200,
+                    'seed': 2,
+                    'shaping_beta': 0.5,
+                    'shaping_gamma': 0.99,
+                    'shaping_positive_only': True,
+                    'state_last_action': False,
+                    'state_timestep_number': False,
+                    'step_mul': 8},
+    'epsilon_anneal_time': 500000,
+    'epsilon_finish': 0.05,
+    'epsilon_start': 1.0,
+    'evaluate': False,
+    'evaluation_epsilon': 0.0,
+    'gamma': 0.99,
+    'grad_norm_clip': 10,
+    'hidden_dim': 256,
+    'hypergroup': None,
+    'hypernet_embed': 64,
+    'hypernet_layers': 2,
+    'label': 'default_label',
+    'learner': 'q_learner',
+    'learner_log_interval': 10000,
+    'load_step': 0,
+    'local_results_path': 'results',
+    'log_interval': 50000,
+    'lr': 0.0005,
+    'mac': 'basic_mac',
+    'mixer': 'qmix',
+    'mixing_embed_dim': 32,
+    'name': 'qmix_tuned_shaped_pos',
+    'obs_agent_id': True,
+    'obs_individual_obs': False,
+    'obs_last_action': False,
+    'optim_alpha': 0.99,
+    'optim_eps': 1e-05,
+    'render': False,
+    'repeat_id': 1,
+    'reward_scalarisation': 'sum',
+    'runner': 'episode',
+    'runner_log_interval': 10000,
+    'save_model': False,
+    'save_model_interval': 50000,
+    'save_replay': False,
+    'seed': 2,
+    'standardise_returns': False,
+    'standardise_rewards': True,
+    't_max': 2050000,
+    'target_update_interval_or_tau': 200,
+    'test_greedy': True,
+    'test_interval': 50000,
+    'test_nepisode': 100,
+    'use_cuda': True,
+    'use_rnn': True,
+    'use_tensorboard': False,
+    'use_wandb': False,
+    'wandb_mode': 'offline',
+    'wandb_project': None,
+    'wandb_save_model': False,
+    'wandb_team': None}
+
+[INFO 01:56:18] my_main Beginning training for 2050000 timesteps
+[INFO 01:56:18] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 44811 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-g_zmm7qw/
+[INFO 01:56:18] absl Connecting to: ws://127.0.0.1:44811/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 44811 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-g_zmm7qw/'
+Starting up...
+Startup Phase 1 complete
+[INFO 01:56:19] absl Connecting to: ws://127.0.0.1:44811/sc2api, attempt: 1, running: True
+[INFO 01:56:20] absl Connecting to: ws://127.0.0.1:44811/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 01:56:21] absl Connecting to: ws://127.0.0.1:44811/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:44811
+Startup Phase 3 complete. Ready for commands.
+[INFO 01:56:22] absl Connecting to: ws://127.0.0.1:44811/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:33664 accepted
+ReadyHandler: 127.0.0.1:33664 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 01:56:33] my_main t_env: 42 / 2050000
+[INFO 01:56:33] my_main Estimated time left: 10 minutes, 34 seconds. Time passed: 15 seconds
+[INFO 02:23:13] my_main Recent Stats | t_env:      50027 | Episode:     1050
+battle_won_mean:           0.0000	dead_allies_mean:          8.0000	dead_enemies_mean:         0.0086	ep_length_mean:           46.7003
+epsilon:                   0.9238	grad_norm:                21.0584	loss:                      1.6231	q_taken_mean:              0.3824
+return_mean:               3.9728	return_std:                0.4966	target_mean:               0.3606	td_error_abs:              0.9432
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     7.3200	test_dead_enemies_mean:    1.0900	test_ep_length_mean:     110.1300
+test_return_mean:          3.0092	test_return_std:           0.8310	
+[INFO 02:23:14] my_main t_env: 50071 / 2050000
+[INFO 02:23:14] my_main Estimated time left: 17 hours, 46 minutes, 34 seconds. Time passed: 26 minutes, 56 seconds
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:33664 disconnected
+[INFO 02:24:55] absl Shutdown gracefully.
+[INFO 02:24:55] absl Shutdown with return code: -15
+[INFO 02:24:55] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 46373 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-dmlzg2_p/
+[INFO 02:24:55] absl Connecting to: ws://127.0.0.1:46373/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 46373 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-dmlzg2_p/'
+Starting up...
+Startup Phase 1 complete
+[INFO 02:24:56] absl Connecting to: ws://127.0.0.1:46373/sc2api, attempt: 1, running: True
+[INFO 02:24:57] absl Connecting to: ws://127.0.0.1:46373/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 02:24:58] absl Connecting to: ws://127.0.0.1:46373/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:46373
+Startup Phase 3 complete. Ready for commands.
+[INFO 02:24:59] absl Connecting to: ws://127.0.0.1:46373/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:59006 accepted
+ReadyHandler: 127.0.0.1:59006 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 02:49:18] my_main Recent Stats | t_env:     100027 | Episode:     2162
+battle_won_mean:           0.0000	dead_allies_mean:          7.9991	dead_enemies_mean:         0.0406	ep_length_mean:           45.4024
+epsilon:                   0.8287	grad_norm:                22.7879	loss:                      1.0033	q_taken_mean:              1.3976
+return_mean:               4.5274	return_std:                0.6412	target_mean:               1.4060	td_error_abs:              0.7515
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     7.6200	test_dead_enemies_mean:    1.8100	test_ep_length_mean:      75.7700
+test_return_mean:          5.8631	test_return_std:           0.9792	
+[INFO 02:49:19] my_main t_env: 100074 / 2050000
+[INFO 02:49:19] my_main Estimated time left: 16 hours, 57 minutes, 20 seconds. Time passed: 53 minutes, 1 seconds
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:59006 disconnected
+[INFO 02:56:24] absl Shutdown gracefully.
+[INFO 02:56:24] absl Shutdown with return code: -15
+[INFO 02:56:25] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 44277 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-v32shm6h/
+[INFO 02:56:25] absl Connecting to: ws://127.0.0.1:44277/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 44277 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-v32shm6h/'
+Starting up...
+Startup Phase 1 complete
+[INFO 02:56:26] absl Connecting to: ws://127.0.0.1:44277/sc2api, attempt: 1, running: True
+[INFO 02:56:27] absl Connecting to: ws://127.0.0.1:44277/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 02:56:28] absl Connecting to: ws://127.0.0.1:44277/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:44277
+Startup Phase 3 complete. Ready for commands.
+[INFO 02:56:29] absl Connecting to: ws://127.0.0.1:44277/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:55692 accepted
+ReadyHandler: 127.0.0.1:55692 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 03:15:30] my_main Recent Stats | t_env:     150063 | Episode:     3281
+battle_won_mean:           0.0000	dead_allies_mean:          7.9903	dead_enemies_mean:         0.1030	ep_length_mean:           44.7586
+epsilon:                   0.7334	grad_norm:                39.2009	loss:                      1.2185	q_taken_mean:              2.3772
+return_mean:               5.0287	return_std:                0.6445	target_mean:               2.3907	td_error_abs:              0.8219
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     7.7467	test_dead_enemies_mean:    1.9067	test_ep_length_mean:      64.2467
+test_return_mean:          6.7750	test_return_std:           0.9810	
+[INFO 03:15:32] my_main t_env: 150103 / 2050000
+[INFO 03:15:32] my_main Estimated time left: 16 hours, 35 minutes, 6 seconds. Time passed: 1 hours, 19 minutes, 13 seconds
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:55692 disconnected
+[INFO 03:27:51] absl Shutdown gracefully.
+[INFO 03:27:51] absl Shutdown with return code: -15
+[INFO 03:27:51] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 38663 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-01zr8lfa/
+[INFO 03:27:51] absl Connecting to: ws://127.0.0.1:38663/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 38663 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-01zr8lfa/'
+Starting up...
+Startup Phase 1 complete
+[INFO 03:27:52] absl Connecting to: ws://127.0.0.1:38663/sc2api, attempt: 1, running: True
+[INFO 03:27:53] absl Connecting to: ws://127.0.0.1:38663/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 03:27:54] absl Connecting to: ws://127.0.0.1:38663/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:38663
+Startup Phase 3 complete. Ready for commands.
+[INFO 03:27:55] absl Connecting to: ws://127.0.0.1:38663/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:51950 accepted
+ReadyHandler: 127.0.0.1:51950 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 03:42:21] my_main Recent Stats | t_env:     200071 | Episode:     4382
+battle_won_mean:           0.0000	dead_allies_mean:          7.9900	dead_enemies_mean:         0.1652	ep_length_mean:           45.1889
+epsilon:                   0.6382	grad_norm:                76.8000	loss:                      1.7339	q_taken_mean:              3.1983
+return_mean:               5.2601	return_std:                0.6393	target_mean:               3.1811	td_error_abs:              0.9670
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     7.8025	test_dead_enemies_mean:    1.8275	test_ep_length_mean:      60.1500
+test_return_mean:          7.1949	test_return_std:           0.9739	
+[INFO 03:42:22] my_main t_env: 200117 / 2050000
+[INFO 03:42:22] my_main Estimated time left: 16 hours, 32 minutes, 59 seconds. Time passed: 1 hours, 46 minutes, 4 seconds
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:51950 disconnected
+[INFO 04:00:19] absl Shutdown gracefully.
+[INFO 04:00:19] absl Shutdown with return code: -15
+[INFO 04:00:19] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 36369 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-a8p2gumn/
+[INFO 04:00:19] absl Connecting to: ws://127.0.0.1:36369/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 36369 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-a8p2gumn/'
+Starting up...
+Startup Phase 1 complete
+[INFO 04:00:20] absl Connecting to: ws://127.0.0.1:36369/sc2api, attempt: 1, running: True
+[INFO 04:00:21] absl Connecting to: ws://127.0.0.1:36369/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 04:00:22] absl Connecting to: ws://127.0.0.1:36369/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:36369
+Startup Phase 3 complete. Ready for commands.
+[INFO 04:00:23] absl Connecting to: ws://127.0.0.1:36369/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:46504 accepted
+ReadyHandler: 127.0.0.1:46504 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 04:10:26] my_main Recent Stats | t_env:     250100 | Episode:     5484
+battle_won_mean:           0.0000	dead_allies_mean:          7.9891	dead_enemies_mean:         0.1783	ep_length_mean:           45.1617
+epsilon:                   0.5430	grad_norm:                77.4981	loss:                      2.1837	q_taken_mean:              3.7255
+return_mean:               5.5655	return_std:                0.7376	target_mean:               3.7339	td_error_abs:              1.0635
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     7.8040	test_dead_enemies_mean:    1.7620	test_ep_length_mean:      60.2740
+test_return_mean:          7.4636	test_return_std:           1.0890	
+[INFO 04:10:28] my_main t_env: 250146 / 2050000
+[INFO 04:10:28] my_main Estimated time left: 16 hours, 50 minutes, 28 seconds. Time passed: 2 hours, 14 minutes, 9 seconds
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:46504 disconnected
+[INFO 04:32:20] absl Shutdown gracefully.
+[INFO 04:32:20] absl Shutdown with return code: -15
+[INFO 04:32:20] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 42165 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-t_k_03in/
+[INFO 04:32:20] absl Connecting to: ws://127.0.0.1:42165/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 42165 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-t_k_03in/'
+Starting up...
+Startup Phase 1 complete
+[INFO 04:32:21] absl Connecting to: ws://127.0.0.1:42165/sc2api, attempt: 1, running: True
+[INFO 04:32:22] absl Connecting to: ws://127.0.0.1:42165/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 04:32:23] absl Connecting to: ws://127.0.0.1:42165/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:42165
+Startup Phase 3 complete. Ready for commands.
+[INFO 04:32:24] absl Connecting to: ws://127.0.0.1:42165/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:51196 accepted
+ReadyHandler: 127.0.0.1:51196 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+Error signal: '11'
+Backtrace:
+/root/lyba/StarCraftII/Versions/Base75689/SC2_x64[0x65e743]
+/usr/lib/x86_64-linux-gnu/libc.so.6(+0x42520)[0x7f5de4d33520]
+[0x7f5dd0aeca00]
+[INFO 04:32:47] absl Shutdown gracefully.
+[INFO 04:32:47] absl Shutdown with return code: -11
+[INFO 04:32:47] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 37791 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-vcwot958/
+[INFO 04:32:47] absl Connecting to: ws://127.0.0.1:37791/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 37791 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-vcwot958/'
+Starting up...
+Startup Phase 1 complete
+[INFO 04:32:48] absl Connecting to: ws://127.0.0.1:37791/sc2api, attempt: 1, running: True
+[INFO 04:32:49] absl Connecting to: ws://127.0.0.1:37791/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 04:32:50] absl Connecting to: ws://127.0.0.1:37791/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:37791
+Startup Phase 3 complete. Ready for commands.
+[INFO 04:32:51] absl Connecting to: ws://127.0.0.1:37791/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:58356 accepted
+ReadyHandler: 127.0.0.1:58356 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 04:38:22] my_main Recent Stats | t_env:     300130 | Episode:     6530
+battle_won_mean:           0.0000	dead_allies_mean:          7.9799	dead_enemies_mean:         0.3410	ep_length_mean:           47.5208
+epsilon:                   0.4478	grad_norm:                72.5936	loss:                      2.4486	q_taken_mean:              4.1492
+return_mean:               6.0193	return_std:                0.9512	target_mean:               4.1701	td_error_abs:              1.1350
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     7.9340	test_dead_enemies_mean:    1.9060	test_ep_length_mean:      51.8080
+test_return_mean:          8.6564	test_return_std:           1.2312	
+[INFO 04:38:24] my_main t_env: 300176 / 2050000
+[INFO 04:38:24] my_main Estimated time left: 16 hours, 17 minutes, 0 seconds. Time passed: 2 hours, 42 minutes, 5 seconds
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:58356 disconnected
+[INFO 05:05:26] absl Shutdown gracefully.
+[INFO 05:05:26] absl Shutdown with return code: -15
+[INFO 05:05:26] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 41659 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-paxkj562/
+[INFO 05:05:26] absl Connecting to: ws://127.0.0.1:41659/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 41659 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-paxkj562/'
+Starting up...
+Startup Phase 1 complete
+[INFO 05:05:27] absl Connecting to: ws://127.0.0.1:41659/sc2api, attempt: 1, running: True
+[INFO 05:05:28] absl Connecting to: ws://127.0.0.1:41659/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 05:05:29] absl Connecting to: ws://127.0.0.1:41659/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:41659
+Startup Phase 3 complete. Ready for commands.
+[INFO 05:05:30] absl Connecting to: ws://127.0.0.1:41659/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:46412 accepted
+ReadyHandler: 127.0.0.1:46412 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 05:06:39] my_main Recent Stats | t_env:     350157 | Episode:     7546
+battle_won_mean:           0.0000	dead_allies_mean:          7.9941	dead_enemies_mean:         0.6077	ep_length_mean:           49.0288
+epsilon:                   0.3526	grad_norm:               117.4494	loss:                      2.2079	q_taken_mean:              4.3418
+return_mean:               6.5331	return_std:                1.0465	target_mean:               4.3108	td_error_abs:              1.0738
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     7.9300	test_dead_enemies_mean:    1.9100	test_ep_length_mean:      56.3380
+test_return_mean:          8.7434	test_return_std:           1.2972	
+[INFO 05:06:40] my_main t_env: 350208 / 2050000
+[INFO 05:06:40] my_main Estimated time left: 16 hours, 28 seconds. Time passed: 3 hours, 10 minutes, 22 seconds
+[INFO 05:33:10] my_main Recent Stats | t_env:     400180 | Episode:     8507
+battle_won_mean:           0.0000	dead_allies_mean:          7.9826	dead_enemies_mean:         0.8408	ep_length_mean:           51.8545
+epsilon:                   0.2573	grad_norm:               112.1359	loss:                      1.9025	q_taken_mean:              4.2518
+return_mean:               6.9010	return_std:                1.0125	target_mean:               4.2329	td_error_abs:              1.0272
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     7.9280	test_dead_enemies_mean:    1.9160	test_ep_length_mean:      59.0940
+test_return_mean:          8.7228	test_return_std:           1.3443	
+[INFO 05:33:12] my_main t_env: 400229 / 2050000
+[INFO 05:33:12] my_main Estimated time left: 14 hours, 35 minutes, 1 seconds. Time passed: 3 hours, 36 minutes, 54 seconds
+RequestQuit command received.
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:46412 disconnected
+Closing Application...
+ResponseThread: No connection, dropping the response.
+[INFO 05:36:29] absl Shutdown gracefully.
+[INFO 05:36:29] absl Shutdown with return code: -15
+[INFO 05:36:29] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 33583 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-ve7kd7x2/
+[INFO 05:36:29] absl Connecting to: ws://127.0.0.1:33583/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 33583 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-ve7kd7x2/'
+Starting up...
+Startup Phase 1 complete
+[INFO 05:36:30] absl Connecting to: ws://127.0.0.1:33583/sc2api, attempt: 1, running: True
+[INFO 05:36:31] absl Connecting to: ws://127.0.0.1:33583/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 05:36:32] absl Connecting to: ws://127.0.0.1:33583/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:33583
+Startup Phase 3 complete. Ready for commands.
+[INFO 05:36:33] absl Connecting to: ws://127.0.0.1:33583/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:37632 accepted
+ReadyHandler: 127.0.0.1:37632 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 05:59:42] my_main Recent Stats | t_env:     450186 | Episode:     9466
+battle_won_mean:           0.0000	dead_allies_mean:          7.9845	dead_enemies_mean:         1.2055	ep_length_mean:           52.0452
+epsilon:                   0.1621	grad_norm:               116.1355	loss:                      1.9612	q_taken_mean:              4.1627
+return_mean:               7.6326	return_std:                1.0220	target_mean:               4.2053	td_error_abs:              1.0580
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     7.9320	test_dead_enemies_mean:    1.9380	test_ep_length_mean:      60.0860
+test_return_mean:          8.6087	test_return_std:           1.4012	
+[INFO 05:59:43] my_main t_env: 450234 / 2050000
+[INFO 05:59:43] my_main Estimated time left: 14 hours, 8 minutes, 38 seconds. Time passed: 4 hours, 3 minutes, 25 seconds
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:37632 disconnected
+[INFO 06:07:22] absl Shutdown gracefully.
+[INFO 06:07:22] absl Shutdown with return code: -15
+[INFO 06:07:22] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 35341 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-esuu0ksp/
+[INFO 06:07:22] absl Connecting to: ws://127.0.0.1:35341/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 35341 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-esuu0ksp/'
+Starting up...
+Startup Phase 1 complete
+[INFO 06:07:23] absl Connecting to: ws://127.0.0.1:35341/sc2api, attempt: 1, running: True
+[INFO 06:07:24] absl Connecting to: ws://127.0.0.1:35341/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 06:07:25] absl Connecting to: ws://127.0.0.1:35341/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:35341
+Startup Phase 3 complete. Ready for commands.
+[INFO 06:07:26] absl Connecting to: ws://127.0.0.1:35341/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:48984 accepted
+ReadyHandler: 127.0.0.1:48984 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 06:25:18] my_main Recent Stats | t_env:     500229 | Episode:    10396
+battle_won_mean:           0.0000	dead_allies_mean:          7.9835	dead_enemies_mean:         1.6298	ep_length_mean:           53.5743
+epsilon:                   0.0669	grad_norm:                56.9948	loss:                      1.4625	q_taken_mean:              3.6446
+return_mean:               8.5356	return_std:                1.1175	target_mean:               3.6124	td_error_abs:              0.8822
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     7.9680	test_dead_enemies_mean:    2.0960	test_ep_length_mean:      59.1620
+test_return_mean:          8.7999	test_return_std:           1.3247	
+[INFO 06:25:19] my_main t_env: 500283 / 2050000
+[INFO 06:25:19] my_main Estimated time left: 13 hours, 12 minutes, 39 seconds. Time passed: 4 hours, 29 minutes, 1 seconds
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:48984 disconnected
+[INFO 06:37:29] absl Shutdown gracefully.
+[INFO 06:37:29] absl Shutdown with return code: -15
+[INFO 06:37:29] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 40115 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-nhsdutxe/
+[INFO 06:37:29] absl Connecting to: ws://127.0.0.1:40115/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 40115 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-nhsdutxe/'
+Starting up...
+Startup Phase 1 complete
+[INFO 06:37:30] absl Connecting to: ws://127.0.0.1:40115/sc2api, attempt: 1, running: True
+[INFO 06:37:31] absl Connecting to: ws://127.0.0.1:40115/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 06:37:32] absl Connecting to: ws://127.0.0.1:40115/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:40115
+Startup Phase 3 complete. Ready for commands.
+[INFO 06:37:33] absl Connecting to: ws://127.0.0.1:40115/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:36850 accepted
+ReadyHandler: 127.0.0.1:36850 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 06:50:38] my_main Recent Stats | t_env:     550250 | Episode:    11308
+battle_won_mean:           0.0000	dead_allies_mean:          7.9825	dead_enemies_mean:         1.8758	ep_length_mean:           54.8846
+epsilon:                   0.0500	grad_norm:                43.1869	loss:                      1.1390	q_taken_mean:              3.5645
+return_mean:               8.8440	return_std:                1.2504	target_mean:               3.5939	td_error_abs:              0.8015
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     7.9720	test_dead_enemies_mean:    2.1380	test_ep_length_mean:      56.9420
+test_return_mean:          8.7471	test_return_std:           1.2678	
+[INFO 06:50:39] my_main t_env: 550299 / 2050000
+[INFO 06:50:39] my_main Estimated time left: 12 hours, 39 minutes, 29 seconds. Time passed: 4 hours, 54 minutes, 21 seconds
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:36850 disconnected
+[INFO 07:08:20] absl Shutdown gracefully.
+[INFO 07:08:20] absl Shutdown with return code: -15
+[INFO 07:08:21] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 42431 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-jx29abjr/
+[INFO 07:08:21] absl Connecting to: ws://127.0.0.1:42431/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 42431 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-jx29abjr/'
+Starting up...
+Startup Phase 1 complete
+[INFO 07:08:22] absl Connecting to: ws://127.0.0.1:42431/sc2api, attempt: 1, running: True
+[INFO 07:08:23] absl Connecting to: ws://127.0.0.1:42431/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 07:08:24] absl Connecting to: ws://127.0.0.1:42431/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:42431
+Startup Phase 3 complete. Ready for commands.
+[INFO 07:08:25] absl Connecting to: ws://127.0.0.1:42431/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:34942 accepted
+ReadyHandler: 127.0.0.1:34942 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 07:17:36] my_main t_env: 600299 / 2050000
+[INFO 07:17:36] my_main Estimated time left: 13 hours, 1 minutes, 31 seconds. Time passed: 5 hours, 21 minutes, 18 seconds
+[INFO 07:20:00] my_main Recent Stats | t_env:     600299 | Episode:    12204
+battle_won_mean:           0.0000	dead_allies_mean:          7.9776	dead_enemies_mean:         2.0939	ep_length_mean:           55.1254
+epsilon:                   0.0500	grad_norm:                65.5331	loss:                      1.1092	q_taken_mean:              3.4720
+return_mean:               9.2985	return_std:                1.1952	target_mean:               3.4651	td_error_abs:              0.7886
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     7.9940	test_dead_enemies_mean:    2.2140	test_ep_length_mean:      55.8480
+test_return_mean:          9.2361	test_return_std:           1.1683	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:34942 disconnected
+[INFO 07:40:01] absl Shutdown gracefully.
+[INFO 07:40:01] absl Shutdown with return code: -15
+[INFO 07:40:01] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 45495 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-8nycimmh/
+[INFO 07:40:01] absl Connecting to: ws://127.0.0.1:45495/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 45495 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-8nycimmh/'
+Starting up...
+Startup Phase 1 complete
+[INFO 07:40:02] absl Connecting to: ws://127.0.0.1:45495/sc2api, attempt: 1, running: True
+[INFO 07:40:03] absl Connecting to: ws://127.0.0.1:45495/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 07:40:04] absl Connecting to: ws://127.0.0.1:45495/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:45495
+Startup Phase 3 complete. Ready for commands.
+[INFO 07:40:05] absl Connecting to: ws://127.0.0.1:45495/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:52758 accepted
+ReadyHandler: 127.0.0.1:52758 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 07:45:07] my_main t_env: 650335 / 2050000
+[INFO 07:45:07] my_main Estimated time left: 12 hours, 49 minutes, 26 seconds. Time passed: 5 hours, 48 minutes, 48 seconds
+[INFO 07:47:25] my_main Recent Stats | t_env:     650335 | Episode:    13074
+battle_won_mean:           0.0000	dead_allies_mean:          7.9661	dead_enemies_mean:         2.4886	ep_length_mean:           57.9343
+epsilon:                   0.0500	grad_norm:                28.2602	loss:                      0.9875	q_taken_mean:              3.4423
+return_mean:               9.9333	return_std:                1.5628	target_mean:               3.4589	td_error_abs:              0.7357
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     7.9960	test_dead_enemies_mean:    2.4280	test_ep_length_mean:      56.3520
+test_return_mean:          9.8207	test_return_std:           1.2246	
+[INFO 08:12:12] my_main t_env: 700373 / 2050000
+[INFO 08:12:12] my_main Estimated time left: 12 hours, 10 minutes, 26 seconds. Time passed: 6 hours, 15 minutes, 53 seconds
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:52758 disconnected
+[INFO 08:12:20] absl Shutdown gracefully.
+[INFO 08:12:20] absl Shutdown with return code: -15
+[INFO 08:12:21] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 41683 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-5e0dbezw/
+[INFO 08:12:21] absl Connecting to: ws://127.0.0.1:41683/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 41683 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-5e0dbezw/'
+Starting up...
+Startup Phase 1 complete
+[INFO 08:12:22] absl Connecting to: ws://127.0.0.1:41683/sc2api, attempt: 1, running: True
+[INFO 08:12:23] absl Connecting to: ws://127.0.0.1:41683/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 08:12:24] absl Connecting to: ws://127.0.0.1:41683/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:41683
+Startup Phase 3 complete. Ready for commands.
+[INFO 08:12:25] absl Connecting to: ws://127.0.0.1:41683/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:50256 accepted
+ReadyHandler: 127.0.0.1:50256 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 08:14:56] my_main Recent Stats | t_env:     700373 | Episode:    13902
+battle_won_mean:           0.0000	dead_allies_mean:          7.9976	dead_enemies_mean:         3.0614	ep_length_mean:           59.1087
+epsilon:                   0.0500	grad_norm:                31.6238	loss:                      0.8374	q_taken_mean:              3.2872
+return_mean:              10.7960	return_std:                1.4270	target_mean:               3.2875	td_error_abs:              0.6774
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     7.9780	test_dead_enemies_mean:    2.6580	test_ep_length_mean:      57.4220
+test_return_mean:         10.1689	test_return_std:           1.2441	
+[INFO 08:39:25] my_main t_env: 750417 / 2050000
+[INFO 08:39:25] my_main Estimated time left: 11 hours, 47 minutes, 5 seconds. Time passed: 6 hours, 43 minutes, 7 seconds
+[INFO 08:42:17] my_main Recent Stats | t_env:     750417 | Episode:    14698
+battle_won_mean:           0.0013	dead_allies_mean:          7.9937	dead_enemies_mean:         3.6092	ep_length_mean:           62.9121
+epsilon:                   0.0500	grad_norm:                39.8356	loss:                      0.9520	q_taken_mean:              3.1317
+return_mean:              11.6283	return_std:                1.2198	target_mean:               3.1526	td_error_abs:              0.7233
+test_battle_won_mean:      0.0000	test_dead_allies_mean:     7.9800	test_dead_enemies_mean:    3.1040	test_ep_length_mean:      59.8160
+test_return_mean:         10.9429	test_return_std:           1.2040	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:50256 disconnected
+[INFO 08:43:35] absl Shutdown gracefully.
+[INFO 08:43:35] absl Shutdown with return code: -15
+[INFO 08:43:35] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 41035 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-u6u5i6_s/
+[INFO 08:43:35] absl Connecting to: ws://127.0.0.1:41035/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 41035 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-u6u5i6_s/'
+Starting up...
+Startup Phase 1 complete
+[INFO 08:43:36] absl Connecting to: ws://127.0.0.1:41035/sc2api, attempt: 1, running: True
+[INFO 08:43:37] absl Connecting to: ws://127.0.0.1:41035/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 08:43:38] absl Connecting to: ws://127.0.0.1:41035/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:41035
+Startup Phase 3 complete. Ready for commands.
+[INFO 08:43:39] absl Connecting to: ws://127.0.0.1:41035/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:41566 accepted
+ReadyHandler: 127.0.0.1:41566 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 09:06:13] my_main t_env: 800449 / 2050000
+[INFO 09:06:13] my_main Estimated time left: 11 hours, 9 minutes, 3 seconds. Time passed: 7 hours, 9 minutes, 54 seconds
+[INFO 09:09:20] my_main Recent Stats | t_env:     800449 | Episode:    15415
+battle_won_mean:           0.0096	dead_allies_mean:          7.9338	dead_enemies_mean:         4.1797	ep_length_mean:           68.0815
+epsilon:                   0.0500	grad_norm:                21.3605	loss:                      0.8373	q_taken_mean:              3.3072
+return_mean:              12.6302	return_std:                1.5678	target_mean:               3.3003	td_error_abs:              0.6833
+test_battle_won_mean:      0.0160	test_dead_allies_mean:     7.9260	test_dead_enemies_mean:    3.6700	test_ep_length_mean:      64.9100
+test_return_mean:         11.8800	test_return_std:           1.4261	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:41566 disconnected
+[INFO 09:14:17] absl Shutdown gracefully.
+[INFO 09:14:17] absl Shutdown with return code: -15
+[INFO 09:14:17] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 38413 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-3344uabn/
+[INFO 09:14:17] absl Connecting to: ws://127.0.0.1:38413/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 38413 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-3344uabn/'
+Starting up...
+Startup Phase 1 complete
+[INFO 09:14:18] absl Connecting to: ws://127.0.0.1:38413/sc2api, attempt: 1, running: True
+[INFO 09:14:19] absl Connecting to: ws://127.0.0.1:38413/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 09:14:20] absl Connecting to: ws://127.0.0.1:38413/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:38413
+Startup Phase 3 complete. Ready for commands.
+[INFO 09:14:21] absl Connecting to: ws://127.0.0.1:38413/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:59572 accepted
+ReadyHandler: 127.0.0.1:59572 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 09:34:02] my_main t_env: 850504 / 2050000
+[INFO 09:34:02] my_main Estimated time left: 11 hours, 6 minutes, 48 seconds. Time passed: 7 hours, 37 minutes, 44 seconds
+[INFO 09:37:14] my_main Recent Stats | t_env:     850504 | Episode:    16101
+battle_won_mean:           0.0539	dead_allies_mean:          7.8110	dead_enemies_mean:         4.8987	ep_length_mean:           73.0107
+epsilon:                   0.0500	grad_norm:                40.7782	loss:                      0.9313	q_taken_mean:              3.1478
+return_mean:              13.9825	return_std:                2.1780	target_mean:               3.1442	td_error_abs:              0.6887
+test_battle_won_mean:      0.0280	test_dead_allies_mean:     7.8860	test_dead_enemies_mean:    4.1240	test_ep_length_mean:      68.5540
+test_return_mean:         12.7332	test_return_std:           1.6362	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:59572 disconnected
+[INFO 09:45:49] absl Shutdown gracefully.
+[INFO 09:45:49] absl Shutdown with return code: -15
+[INFO 09:45:49] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 39497 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-r7zadamp/
+[INFO 09:45:49] absl Connecting to: ws://127.0.0.1:39497/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 39497 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-r7zadamp/'
+Starting up...
+Startup Phase 1 complete
+[INFO 09:45:50] absl Connecting to: ws://127.0.0.1:39497/sc2api, attempt: 1, running: True
+[INFO 09:45:51] absl Connecting to: ws://127.0.0.1:39497/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 09:45:52] absl Connecting to: ws://127.0.0.1:39497/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:39497
+Startup Phase 3 complete. Ready for commands.
+[INFO 09:45:53] absl Connecting to: ws://127.0.0.1:39497/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:52184 accepted
+ReadyHandler: 127.0.0.1:52184 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 10:02:06] my_main t_env: 900510 / 2050000
+[INFO 10:02:06] my_main Estimated time left: 10 hours, 45 minutes, 6 seconds. Time passed: 8 hours, 5 minutes, 48 seconds
+[INFO 10:04:44] my_main Recent Stats | t_env:     900510 | Episode:    16779
+battle_won_mean:           0.0849	dead_allies_mean:          7.7163	dead_enemies_mean:         5.2379	ep_length_mean:           73.4136
+epsilon:                   0.0500	grad_norm:                35.2430	loss:                      0.8570	q_taken_mean:              3.2222
+return_mean:              14.4477	return_std:                2.4176	target_mean:               3.2004	td_error_abs:              0.6815
+test_battle_won_mean:      0.0420	test_dead_allies_mean:     7.8380	test_dead_enemies_mean:    4.5820	test_ep_length_mean:      71.5500
+test_return_mean:         13.3863	test_return_std:           1.7778	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:52184 disconnected
+[INFO 10:16:48] absl Shutdown gracefully.
+[INFO 10:16:48] absl Shutdown with return code: -15
+[INFO 10:16:48] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 41375 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-5wpd0993/
+[INFO 10:16:48] absl Connecting to: ws://127.0.0.1:41375/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 41375 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-5wpd0993/'
+Starting up...
+Startup Phase 1 complete
+[INFO 10:16:49] absl Connecting to: ws://127.0.0.1:41375/sc2api, attempt: 1, running: True
+[INFO 10:16:50] absl Connecting to: ws://127.0.0.1:41375/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 10:16:51] absl Connecting to: ws://127.0.0.1:41375/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:41375
+Startup Phase 3 complete. Ready for commands.
+[INFO 10:16:52] absl Connecting to: ws://127.0.0.1:41375/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:45944 accepted
+ReadyHandler: 127.0.0.1:45944 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 10:28:24] my_main t_env: 950529 / 2050000
+[INFO 10:28:24] my_main Estimated time left: 9 hours, 38 minutes, 8 seconds. Time passed: 8 hours, 32 minutes, 6 seconds
+[INFO 10:31:14] my_main Recent Stats | t_env:     950529 | Episode:    17474
+battle_won_mean:           0.0825	dead_allies_mean:          7.6859	dead_enemies_mean:         5.1172	ep_length_mean:           72.7894
+epsilon:                   0.0500	grad_norm:                23.0996	loss:                      0.9085	q_taken_mean:              3.1970
+return_mean:              14.4029	return_std:                2.3822	target_mean:               3.2175	td_error_abs:              0.6707
+test_battle_won_mean:      0.0920	test_dead_allies_mean:     7.7060	test_dead_enemies_mean:    5.1600	test_ep_length_mean:      73.8580
+test_return_mean:         14.3646	test_return_std:           2.0725	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:45944 disconnected
+[INFO 10:47:39] absl Shutdown gracefully.
+[INFO 10:47:39] absl Shutdown with return code: -15
+[INFO 10:47:39] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 45451 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-2mw65swm/
+[INFO 10:47:39] absl Connecting to: ws://127.0.0.1:45451/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 45451 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-2mw65swm/'
+Starting up...
+Startup Phase 1 complete
+[INFO 10:47:40] absl Connecting to: ws://127.0.0.1:45451/sc2api, attempt: 1, running: True
+[INFO 10:47:41] absl Connecting to: ws://127.0.0.1:45451/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 10:47:42] absl Connecting to: ws://127.0.0.1:45451/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:45451
+Startup Phase 3 complete. Ready for commands.
+[INFO 10:47:43] absl Connecting to: ws://127.0.0.1:45451/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:40766 accepted
+ReadyHandler: 127.0.0.1:40766 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 10:55:57] my_main t_env: 1000597 / 2050000
+[INFO 10:55:57] my_main Estimated time left: 9 hours, 37 minutes, 29 seconds. Time passed: 8 hours, 59 minutes, 39 seconds
+[INFO 10:58:47] my_main Recent Stats | t_env:    1000597 | Episode:    18227
+battle_won_mean:           0.0968	dead_allies_mean:          7.6845	dead_enemies_mean:         5.2598	ep_length_mean:           66.9656
+epsilon:                   0.0500	grad_norm:                17.4039	loss:                      1.1345	q_taken_mean:              3.1928
+return_mean:              14.5276	return_std:                2.4707	target_mean:               3.2054	td_error_abs:              0.6590
+test_battle_won_mean:      0.1880	test_dead_allies_mean:     7.3420	test_dead_enemies_mean:    5.7620	test_ep_length_mean:      73.8360
+test_return_mean:         15.3590	test_return_std:           2.4345	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:40766 disconnected
+[INFO 11:19:03] absl Shutdown gracefully.
+[INFO 11:19:03] absl Shutdown with return code: -15
+[INFO 11:19:03] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 39459 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-rp6fw8am/
+[INFO 11:19:03] absl Connecting to: ws://127.0.0.1:39459/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 39459 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-rp6fw8am/'
+Starting up...
+Startup Phase 1 complete
+[INFO 11:19:04] absl Connecting to: ws://127.0.0.1:39459/sc2api, attempt: 1, running: True
+[INFO 11:19:05] absl Connecting to: ws://127.0.0.1:39459/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 11:19:06] absl Connecting to: ws://127.0.0.1:39459/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:39459
+Startup Phase 3 complete. Ready for commands.
+[INFO 11:19:07] absl Connecting to: ws://127.0.0.1:39459/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:38790 accepted
+ReadyHandler: 127.0.0.1:38790 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 11:22:55] my_main t_env: 1050638 / 2050000
+[INFO 11:22:55] my_main Estimated time left: 8 hours, 58 minutes, 28 seconds. Time passed: 9 hours, 26 minutes, 37 seconds
+[INFO 11:25:42] my_main Recent Stats | t_env:    1050638 | Episode:    18957
+battle_won_mean:           0.1659	dead_allies_mean:          7.4312	dead_enemies_mean:         5.8087	ep_length_mean:           68.2709
+epsilon:                   0.0500	grad_norm:                23.3467	loss:                      0.9068	q_taken_mean:              3.2740
+return_mean:              15.3018	return_std:                2.7394	target_mean:               3.2751	td_error_abs:              0.6788
+test_battle_won_mean:      0.2340	test_dead_allies_mean:     7.2080	test_dead_enemies_mean:    6.0600	test_ep_length_mean:      71.6960
+test_return_mean:         15.7462	test_return_std:           2.5775	
+[INFO 11:51:09] my_main t_env: 1100709 / 2050000
+[INFO 11:51:09] my_main Estimated time left: 8 hours, 55 minutes, 3 seconds. Time passed: 9 hours, 54 minutes, 50 seconds
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:38790 disconnected
+[INFO 11:51:16] absl Shutdown gracefully.
+[INFO 11:51:16] absl Shutdown with return code: -15
+[INFO 11:51:16] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 40239 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-3b6ah7va/
+[INFO 11:51:16] absl Connecting to: ws://127.0.0.1:40239/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 40239 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-3b6ah7va/'
+Starting up...
+Startup Phase 1 complete
+[INFO 11:51:17] absl Connecting to: ws://127.0.0.1:40239/sc2api, attempt: 1, running: True
+[INFO 11:51:18] absl Connecting to: ws://127.0.0.1:40239/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 11:51:19] absl Connecting to: ws://127.0.0.1:40239/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:40239
+Startup Phase 3 complete. Ready for commands.
+[INFO 11:51:20] absl Connecting to: ws://127.0.0.1:40239/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:48036 accepted
+ReadyHandler: 127.0.0.1:48036 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 11:54:22] my_main Recent Stats | t_env:    1100709 | Episode:    19690
+battle_won_mean:           0.2018	dead_allies_mean:          7.3046	dead_enemies_mean:         6.1057	ep_length_mean:           68.4848
+epsilon:                   0.0500	grad_norm:                46.7423	loss:                      1.0088	q_taken_mean:              3.2956
+return_mean:              15.6200	return_std:                2.7452	target_mean:               3.3138	td_error_abs:              0.7502
+test_battle_won_mean:      0.2880	test_dead_allies_mean:     6.9840	test_dead_enemies_mean:    6.3840	test_ep_length_mean:      69.8160
+test_return_mean:         16.1342	test_return_std:           2.8156	
+[INFO 12:14:06] my_main t_env: 1150718 / 2050000
+[INFO 12:14:06] my_main Estimated time left: 6 hours, 52 minutes, 56 seconds. Time passed: 10 hours, 17 minutes, 48 seconds
+[INFO 12:16:16] my_main Recent Stats | t_env:    1150718 | Episode:    20413
+battle_won_mean:           0.2288	dead_allies_mean:          7.2233	dead_enemies_mean:         6.0986	ep_length_mean:           68.9767
+epsilon:                   0.0500	grad_norm:                23.7736	loss:                      0.9283	q_taken_mean:              3.3871
+return_mean:              15.6902	return_std:                2.9023	target_mean:               3.3740	td_error_abs:              0.7072
+test_battle_won_mean:      0.3520	test_dead_allies_mean:     6.7640	test_dead_enemies_mean:    6.7500	test_ep_length_mean:      69.6440
+test_return_mean:         16.6882	test_return_std:           2.9987	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:48036 disconnected
+[INFO 12:17:01] absl Shutdown gracefully.
+[INFO 12:17:01] absl Shutdown with return code: -15
+[INFO 12:17:01] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 39541 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-jeyr442t/
+[INFO 12:17:01] absl Connecting to: ws://127.0.0.1:39541/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 39541 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-jeyr442t/'
+Starting up...
+Startup Phase 1 complete
+[INFO 12:17:02] absl Connecting to: ws://127.0.0.1:39541/sc2api, attempt: 1, running: True
+[INFO 12:17:03] absl Connecting to: ws://127.0.0.1:39541/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 12:17:04] absl Connecting to: ws://127.0.0.1:39541/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:39541
+Startup Phase 3 complete. Ready for commands.
+[INFO 12:17:05] absl Connecting to: ws://127.0.0.1:39541/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:42914 accepted
+ReadyHandler: 127.0.0.1:42914 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 12:39:46] my_main t_env: 1200751 / 2050000
+[INFO 12:39:46] my_main Estimated time left: 7 hours, 15 minutes, 30 seconds. Time passed: 10 hours, 43 minutes, 28 seconds
+[INFO 12:42:37] my_main Recent Stats | t_env:    1200751 | Episode:    21131
+battle_won_mean:           0.3098	dead_allies_mean:          6.8128	dead_enemies_mean:         6.4817	ep_length_mean:           70.0447
+epsilon:                   0.0500	grad_norm:                36.7112	loss:                      1.0616	q_taken_mean:              3.4660
+return_mean:              16.1940	return_std:                3.1350	target_mean:               3.4781	td_error_abs:              0.7660
+test_battle_won_mean:      0.4300	test_dead_allies_mean:     6.3940	test_dead_enemies_mean:    7.0620	test_ep_length_mean:      68.8080
+test_return_mean:         17.1283	test_return_std:           3.0062	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:42914 disconnected
+[INFO 12:47:40] absl Shutdown gracefully.
+[INFO 12:47:40] absl Shutdown with return code: -15
+[INFO 12:47:40] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 33749 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-un3gebnb/
+[INFO 12:47:40] absl Connecting to: ws://127.0.0.1:33749/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 33749 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-un3gebnb/'
+Starting up...
+Startup Phase 1 complete
+[INFO 12:47:41] absl Connecting to: ws://127.0.0.1:33749/sc2api, attempt: 1, running: True
+[INFO 12:47:42] absl Connecting to: ws://127.0.0.1:33749/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 12:47:43] absl Connecting to: ws://127.0.0.1:33749/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:33749
+Startup Phase 3 complete. Ready for commands.
+[INFO 12:47:44] absl Connecting to: ws://127.0.0.1:33749/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:54924 accepted
+ReadyHandler: 127.0.0.1:54924 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 13:07:22] my_main t_env: 1250885 / 2050000
+[INFO 13:07:22] my_main Estimated time left: 7 hours, 19 minutes, 57 seconds. Time passed: 11 hours, 11 minutes, 4 seconds
+[INFO 13:10:21] my_main Recent Stats | t_env:    1250885 | Episode:    21831
+battle_won_mean:           0.3473	dead_allies_mean:          6.6676	dead_enemies_mean:         6.7379	ep_length_mean:           71.1329
+epsilon:                   0.0500	grad_norm:                31.2186	loss:                      1.2077	q_taken_mean:              3.4851
+return_mean:              16.5672	return_std:                3.1412	target_mean:               3.4925	td_error_abs:              0.8070
+test_battle_won_mean:      0.4880	test_dead_allies_mean:     6.0500	test_dead_enemies_mean:    7.2760	test_ep_length_mean:      69.4280
+test_return_mean:         17.4607	test_return_std:           2.8414	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:54924 disconnected
+[INFO 13:19:08] absl Shutdown gracefully.
+[INFO 13:19:08] absl Shutdown with return code: -15
+[INFO 13:19:08] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 36321 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-0qgeavts/
+[INFO 13:19:08] absl Connecting to: ws://127.0.0.1:36321/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 36321 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-0qgeavts/'
+Starting up...
+Startup Phase 1 complete
+[INFO 13:19:09] absl Connecting to: ws://127.0.0.1:36321/sc2api, attempt: 1, running: True
+[INFO 13:19:10] absl Connecting to: ws://127.0.0.1:36321/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 13:19:11] absl Connecting to: ws://127.0.0.1:36321/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:36321
+Startup Phase 3 complete. Ready for commands.
+[INFO 13:19:12] absl Connecting to: ws://127.0.0.1:36321/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:45566 accepted
+ReadyHandler: 127.0.0.1:45566 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 13:33:57] my_main t_env: 1300902 / 2050000
+[INFO 13:33:57] my_main Estimated time left: 6 hours, 38 minutes, 4 seconds. Time passed: 11 hours, 37 minutes, 38 seconds
+[INFO 13:36:38] my_main Recent Stats | t_env:    1300902 | Episode:    22507
+battle_won_mean:           0.4416	dead_allies_mean:          6.1487	dead_enemies_mean:         7.1459	ep_length_mean:           73.8264
+epsilon:                   0.0500	grad_norm:                37.2011	loss:                      1.3321	q_taken_mean:              3.5680
+return_mean:              17.2175	return_std:                3.0661	target_mean:               3.5652	td_error_abs:              0.8486
+test_battle_won_mean:      0.5460	test_dead_allies_mean:     5.7280	test_dead_enemies_mean:    7.5260	test_ep_length_mean:      69.9020
+test_return_mean:         17.8139	test_return_std:           2.8014	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:45566 disconnected
+[INFO 13:48:31] absl Shutdown gracefully.
+[INFO 13:48:31] absl Shutdown with return code: -15
+[INFO 13:48:31] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 32859 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-ewk4eqyh/
+[INFO 13:48:31] absl Connecting to: ws://127.0.0.1:32859/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 32859 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-ewk4eqyh/'
+Starting up...
+Startup Phase 1 complete
+[INFO 13:48:32] absl Connecting to: ws://127.0.0.1:32859/sc2api, attempt: 1, running: True
+[INFO 13:48:33] absl Connecting to: ws://127.0.0.1:32859/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 13:48:34] absl Connecting to: ws://127.0.0.1:32859/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:32859
+Startup Phase 3 complete. Ready for commands.
+[INFO 13:48:35] absl Connecting to: ws://127.0.0.1:32859/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:47300 accepted
+ReadyHandler: 127.0.0.1:47300 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 13:59:21] my_main t_env: 1350919 / 2050000
+[INFO 13:59:21] my_main Estimated time left: 5 hours, 54 minutes, 59 seconds. Time passed: 12 hours, 3 minutes, 2 seconds
+[INFO 14:02:08] my_main Recent Stats | t_env:    1350919 | Episode:    23177
+battle_won_mean:           0.5945	dead_allies_mean:          5.5139	dead_enemies_mean:         7.7419	ep_length_mean:           74.0168
+epsilon:                   0.0500	grad_norm:                35.8401	loss:                      1.3489	q_taken_mean:              3.5486
+return_mean:              18.1260	return_std:                2.8883	target_mean:               3.5350	td_error_abs:              0.8352
+test_battle_won_mean:      0.6540	test_dead_allies_mean:     5.2020	test_dead_enemies_mean:    7.9120	test_ep_length_mean:      70.9800
+test_return_mean:         18.4418	test_return_std:           2.4709	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:47300 disconnected
+[INFO 14:18:33] absl Shutdown gracefully.
+[INFO 14:18:33] absl Shutdown with return code: -15
+[INFO 14:18:33] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 37167 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-ypq8v3e4/
+[INFO 14:18:33] absl Connecting to: ws://127.0.0.1:37167/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 37167 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-ypq8v3e4/'
+Starting up...
+Startup Phase 1 complete
+[INFO 14:18:34] absl Connecting to: ws://127.0.0.1:37167/sc2api, attempt: 1, running: True
+[INFO 14:18:35] absl Connecting to: ws://127.0.0.1:37167/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 14:18:36] absl Connecting to: ws://127.0.0.1:37167/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:37167
+Startup Phase 3 complete. Ready for commands.
+[INFO 14:18:37] absl Connecting to: ws://127.0.0.1:37167/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:47348 accepted
+ReadyHandler: 127.0.0.1:47348 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 14:26:08] my_main t_env: 1400922 / 2050000
+[INFO 14:26:08] my_main Estimated time left: 5 hours, 47 minutes, 41 seconds. Time passed: 12 hours, 29 minutes, 49 seconds
+[INFO 14:29:07] my_main Recent Stats | t_env:    1400922 | Episode:    23841
+battle_won_mean:           0.7050	dead_allies_mean:          5.0169	dead_enemies_mean:         8.0834	ep_length_mean:           75.5692
+epsilon:                   0.0500	grad_norm:                36.1785	loss:                      1.7764	q_taken_mean:              3.7207
+return_mean:              18.7281	return_std:                2.5934	target_mean:               3.7188	td_error_abs:              0.9166
+test_battle_won_mean:      0.7560	test_dead_allies_mean:     4.5540	test_dead_enemies_mean:    8.2900	test_ep_length_mean:      72.1000
+test_return_mean:         19.0445	test_return_std:           2.1143	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:47348 disconnected
+[INFO 14:49:27] absl Shutdown gracefully.
+[INFO 14:49:27] absl Shutdown with return code: -15
+[INFO 14:49:27] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 43615 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-6n8igcs2/
+[INFO 14:49:27] absl Connecting to: ws://127.0.0.1:43615/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 43615 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-6n8igcs2/'
+Starting up...
+Startup Phase 1 complete
+[INFO 14:49:28] absl Connecting to: ws://127.0.0.1:43615/sc2api, attempt: 1, running: True
+[INFO 14:49:29] absl Connecting to: ws://127.0.0.1:43615/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 14:49:30] absl Connecting to: ws://127.0.0.1:43615/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:43615
+Startup Phase 3 complete. Ready for commands.
+[INFO 14:49:31] absl Connecting to: ws://127.0.0.1:43615/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:49522 accepted
+ReadyHandler: 127.0.0.1:49522 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 14:53:34] my_main t_env: 1450980 / 2050000
+[INFO 14:53:34] my_main Estimated time left: 5 hours, 28 minutes, 26 seconds. Time passed: 12 hours, 57 minutes, 16 seconds
+[INFO 14:56:45] my_main Recent Stats | t_env:    1450980 | Episode:    24516
+battle_won_mean:           0.7556	dead_allies_mean:          4.5379	dead_enemies_mean:         8.2466	ep_length_mean:           74.4434
+epsilon:                   0.0500	grad_norm:                38.5210	loss:                      1.5450	q_taken_mean:              3.8771
+return_mean:              18.9599	return_std:                2.5209	target_mean:               3.8838	td_error_abs:              0.9021
+test_battle_won_mean:      0.8020	test_dead_allies_mean:     4.2260	test_dead_enemies_mean:    8.4400	test_ep_length_mean:      73.3540
+test_return_mean:         19.3062	test_return_std:           1.9135	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:49522 disconnected
+[INFO 15:21:09] absl Shutdown gracefully.
+[INFO 15:21:09] absl Shutdown with return code: -15
+[INFO 15:21:09] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 38077 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-y244xk7_/
+[INFO 15:21:09] absl Connecting to: ws://127.0.0.1:38077/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 38077 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-y244xk7_/'
+Starting up...
+Startup Phase 1 complete
+[INFO 15:21:10] absl Connecting to: ws://127.0.0.1:38077/sc2api, attempt: 1, running: True
+[INFO 15:21:11] absl Connecting to: ws://127.0.0.1:38077/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 15:21:12] absl Connecting to: ws://127.0.0.1:38077/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:38077
+Startup Phase 3 complete. Ready for commands.
+[INFO 15:21:13] absl Connecting to: ws://127.0.0.1:38077/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:41496 accepted
+ReadyHandler: 127.0.0.1:41496 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 15:21:26] my_main t_env: 1501047 / 2050000
+[INFO 15:21:26] my_main Estimated time left: 5 hours, 5 minutes, 23 seconds. Time passed: 13 hours, 25 minutes, 7 seconds
+[INFO 15:24:21] my_main Recent Stats | t_env:    1501047 | Episode:    25182
+battle_won_mean:           0.7995	dead_allies_mean:          4.2024	dead_enemies_mean:         8.3768	ep_length_mean:           75.1611
+epsilon:                   0.0500	grad_norm:                31.1423	loss:                      1.5246	q_taken_mean:              3.9044
+return_mean:              19.2255	return_std:                2.2074	target_mean:               3.9128	td_error_abs:              0.8969
+test_battle_won_mean:      0.8300	test_dead_allies_mean:     3.9560	test_dead_enemies_mean:    8.5100	test_ep_length_mean:      73.5320
+test_return_mean:         19.4229	test_return_std:           1.8164	
+[INFO 15:49:02] my_main t_env: 1551064 / 2050000
+[INFO 15:49:02] my_main Estimated time left: 4 hours, 35 minutes, 20 seconds. Time passed: 13 hours, 52 minutes, 44 seconds
+[INFO 15:52:28] my_main Recent Stats | t_env:    1551064 | Episode:    25837
+battle_won_mean:           0.7866	dead_allies_mean:          4.4379	dead_enemies_mean:         8.3536	ep_length_mean:           75.8978
+epsilon:                   0.0500	grad_norm:                22.2214	loss:                      1.4852	q_taken_mean:              4.2409
+return_mean:              19.2110	return_std:                2.1832	target_mean:               4.2559	td_error_abs:              0.8847
+test_battle_won_mean:      0.8840	test_dead_allies_mean:     3.6680	test_dead_enemies_mean:    8.6960	test_ep_length_mean:      74.3660
+test_return_mean:         19.7369	test_return_std:           1.5514	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:41496 disconnected
+[INFO 15:52:38] absl Shutdown gracefully.
+[INFO 15:52:38] absl Shutdown with return code: -15
+[INFO 15:52:38] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 43263 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-ahh_6t3i/
+[INFO 15:52:38] absl Connecting to: ws://127.0.0.1:43263/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 43263 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-ahh_6t3i/'
+Starting up...
+Startup Phase 1 complete
+[INFO 15:52:39] absl Connecting to: ws://127.0.0.1:43263/sc2api, attempt: 1, running: True
+[INFO 15:52:40] absl Connecting to: ws://127.0.0.1:43263/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 15:52:41] absl Connecting to: ws://127.0.0.1:43263/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:43263
+Startup Phase 3 complete. Ready for commands.
+[INFO 15:52:42] absl Connecting to: ws://127.0.0.1:43263/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:36694 accepted
+ReadyHandler: 127.0.0.1:36694 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 16:18:28] my_main t_env: 1601125 / 2050000
+[INFO 16:18:28] my_main Estimated time left: 4 hours, 23 minutes, 52 seconds. Time passed: 14 hours, 22 minutes, 9 seconds
+[INFO 16:21:32] my_main Recent Stats | t_env:    1601125 | Episode:    26486
+battle_won_mean:           0.7406	dead_allies_mean:          4.6184	dead_enemies_mean:         8.1810	ep_length_mean:           77.3881
+epsilon:                   0.0500	grad_norm:                46.1517	loss:                      1.4268	q_taken_mean:              4.5892
+return_mean:              18.9233	return_std:                2.5142	target_mean:               4.5915	td_error_abs:              0.8659
+test_battle_won_mean:      0.8940	test_dead_allies_mean:     3.5020	test_dead_enemies_mean:    8.7260	test_ep_length_mean:      74.1840
+test_return_mean:         19.7955	test_return_std:           1.4468	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:36694 disconnected
+[INFO 16:25:51] absl Shutdown gracefully.
+[INFO 16:25:51] absl Shutdown with return code: -15
+[INFO 16:25:51] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 41585 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-b1an9zcr/
+[INFO 16:25:51] absl Connecting to: ws://127.0.0.1:41585/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 41585 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-b1an9zcr/'
+Starting up...
+Startup Phase 1 complete
+[INFO 16:25:52] absl Connecting to: ws://127.0.0.1:41585/sc2api, attempt: 1, running: True
+[INFO 16:25:53] absl Connecting to: ws://127.0.0.1:41585/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 16:25:54] absl Connecting to: ws://127.0.0.1:41585/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:41585
+Startup Phase 3 complete. Ready for commands.
+[INFO 16:25:55] absl Connecting to: ws://127.0.0.1:41585/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:49900 accepted
+ReadyHandler: 127.0.0.1:49900 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 16:47:59] my_main t_env: 1651172 / 2050000
+[INFO 16:47:59] my_main Estimated time left: 3 hours, 55 minutes, 13 seconds. Time passed: 14 hours, 51 minutes, 40 seconds
+[INFO 16:51:14] my_main Recent Stats | t_env:    1651172 | Episode:    27155
+battle_won_mean:           0.8382	dead_allies_mean:          4.0254	dead_enemies_mean:         8.4823	ep_length_mean:           75.0707
+epsilon:                   0.0500	grad_norm:                38.3438	loss:                      1.2933	q_taken_mean:              4.7712
+return_mean:              19.4055	return_std:                2.2036	target_mean:               4.7694	td_error_abs:              0.8417
+test_battle_won_mean:      0.9040	test_dead_allies_mean:     3.3520	test_dead_enemies_mean:    8.7440	test_ep_length_mean:      73.1540
+test_return_mean:         19.8382	test_return_std:           1.3725	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:49900 disconnected
+[INFO 16:59:44] absl Shutdown gracefully.
+[INFO 16:59:44] absl Shutdown with return code: -15
+[INFO 16:59:44] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 36137 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-u_rluod7/
+[INFO 16:59:44] absl Connecting to: ws://127.0.0.1:36137/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 36137 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-u_rluod7/'
+Starting up...
+Startup Phase 1 complete
+[INFO 16:59:45] absl Connecting to: ws://127.0.0.1:36137/sc2api, attempt: 1, running: True
+[INFO 16:59:46] absl Connecting to: ws://127.0.0.1:36137/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 16:59:47] absl Connecting to: ws://127.0.0.1:36137/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:36137
+Startup Phase 3 complete. Ready for commands.
+[INFO 16:59:48] absl Connecting to: ws://127.0.0.1:36137/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:37286 accepted
+ReadyHandler: 127.0.0.1:37286 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 17:17:02] my_main t_env: 1701203 / 2050000
+[INFO 17:17:02] my_main Estimated time left: 3 hours, 22 minutes, 34 seconds. Time passed: 15 hours, 20 minutes, 44 seconds
+[INFO 17:19:58] my_main Recent Stats | t_env:    1701203 | Episode:    27835
+battle_won_mean:           0.8562	dead_allies_mean:          3.8497	dead_enemies_mean:         8.5835	ep_length_mean:           73.5049
+epsilon:                   0.0500	grad_norm:                33.7759	loss:                      1.2366	q_taken_mean:              4.9568
+return_mean:              19.5777	return_std:                1.8154	target_mean:               4.9323	td_error_abs:              0.8103
+test_battle_won_mean:      0.9280	test_dead_allies_mean:     3.0800	test_dead_enemies_mean:    8.8120	test_ep_length_mean:      72.2440
+test_return_mean:         19.9599	test_return_std:           1.0978	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:37286 disconnected
+[INFO 17:32:30] absl Shutdown gracefully.
+[INFO 17:32:30] absl Shutdown with return code: -15
+[INFO 17:32:30] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 43599 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-5dl_xcc1/
+[INFO 17:32:30] absl Connecting to: ws://127.0.0.1:43599/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 43599 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-5dl_xcc1/'
+Starting up...
+Startup Phase 1 complete
+[INFO 17:32:31] absl Connecting to: ws://127.0.0.1:43599/sc2api, attempt: 1, running: True
+[INFO 17:32:32] absl Connecting to: ws://127.0.0.1:43599/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 17:32:33] absl Connecting to: ws://127.0.0.1:43599/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:43599
+Startup Phase 3 complete. Ready for commands.
+[INFO 17:32:34] absl Connecting to: ws://127.0.0.1:43599/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:37778 accepted
+ReadyHandler: 127.0.0.1:37778 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 17:45:28] my_main t_env: 1751226 / 2050000
+[INFO 17:45:28] my_main Estimated time left: 2 hours, 49 minutes, 47 seconds. Time passed: 15 hours, 49 minutes, 9 seconds
+[INFO 17:48:53] my_main Recent Stats | t_env:    1751226 | Episode:    28501
+battle_won_mean:           0.8462	dead_allies_mean:          3.9038	dead_enemies_mean:         8.5579	ep_length_mean:           74.9651
+epsilon:                   0.0500	grad_norm:                31.7924	loss:                      1.4469	q_taken_mean:              4.9747
+return_mean:              19.5542	return_std:                1.8263	target_mean:               4.9686	td_error_abs:              0.8511
+test_battle_won_mean:      0.9360	test_dead_allies_mean:     3.0160	test_dead_enemies_mean:    8.8520	test_ep_length_mean:      72.1660
+test_return_mean:         20.0185	test_return_std:           0.9762	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:37778 disconnected
+[INFO 18:06:06] absl Shutdown gracefully.
+[INFO 18:06:06] absl Shutdown with return code: -15
+[INFO 18:06:06] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 36501 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-abd9u2u4/
+[INFO 18:06:06] absl Connecting to: ws://127.0.0.1:36501/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 36501 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-abd9u2u4/'
+Starting up...
+Startup Phase 1 complete
+[INFO 18:06:07] absl Connecting to: ws://127.0.0.1:36501/sc2api, attempt: 1, running: True
+[INFO 18:06:08] absl Connecting to: ws://127.0.0.1:36501/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 18:06:09] absl Connecting to: ws://127.0.0.1:36501/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:36501
+Startup Phase 3 complete. Ready for commands.
+[INFO 18:06:10] absl Connecting to: ws://127.0.0.1:36501/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:40952 accepted
+ReadyHandler: 127.0.0.1:40952 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 18:15:40] my_main t_env: 1801237 / 2050000
+[INFO 18:15:40] my_main Estimated time left: 2 hours, 30 minutes, 15 seconds. Time passed: 16 hours, 19 minutes, 22 seconds
+[INFO 18:18:29] my_main Recent Stats | t_env:    1801237 | Episode:    29173
+battle_won_mean:           0.8437	dead_allies_mean:          3.6858	dead_enemies_mean:         8.5464	ep_length_mean:           74.5740
+epsilon:                   0.0500	grad_norm:                44.7158	loss:                      1.2902	q_taken_mean:              5.1114
+return_mean:              19.5384	return_std:                1.8287	target_mean:               5.1174	td_error_abs:              0.8213
+test_battle_won_mean:      0.9540	test_dead_allies_mean:     2.7360	test_dead_enemies_mean:    8.8980	test_ep_length_mean:      71.2280
+test_return_mean:         20.1028	test_return_std:           0.8334	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:40952 disconnected
+[INFO 18:40:33] absl Shutdown gracefully.
+[INFO 18:40:33] absl Shutdown with return code: -15
+[INFO 18:40:33] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 46499 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-4gj0osqt/
+[INFO 18:40:33] absl Connecting to: ws://127.0.0.1:46499/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 46499 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-4gj0osqt/'
+Starting up...
+Startup Phase 1 complete
+[INFO 18:40:34] absl Connecting to: ws://127.0.0.1:46499/sc2api, attempt: 1, running: True
+[INFO 18:40:35] absl Connecting to: ws://127.0.0.1:46499/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 18:40:36] absl Connecting to: ws://127.0.0.1:46499/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:46499
+Startup Phase 3 complete. Ready for commands.
+[INFO 18:40:37] absl Connecting to: ws://127.0.0.1:46499/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:45654 accepted
+ReadyHandler: 127.0.0.1:45654 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 18:45:49] my_main t_env: 1851287 / 2050000
+[INFO 18:45:49] my_main Estimated time left: 1 hours, 59 minutes, 40 seconds. Time passed: 16 hours, 49 minutes, 30 seconds
+[INFO 18:49:11] my_main Recent Stats | t_env:    1851287 | Episode:    29845
+battle_won_mean:           0.8737	dead_allies_mean:          3.5515	dead_enemies_mean:         8.6359	ep_length_mean:           74.4364
+epsilon:                   0.0500	grad_norm:                34.0545	loss:                      1.1948	q_taken_mean:              5.0411
+return_mean:              19.6712	return_std:                1.7515	target_mean:               5.0425	td_error_abs:              0.7831
+test_battle_won_mean:      0.9660	test_dead_allies_mean:     2.5960	test_dead_enemies_mean:    8.9260	test_ep_length_mean:      71.0580
+test_return_mean:         20.1581	test_return_std:           0.7017	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:45654 disconnected
+[INFO 19:14:27] absl Shutdown gracefully.
+[INFO 19:14:27] absl Shutdown with return code: -15
+[INFO 19:14:27] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 41359 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-u2rd4pai/
+[INFO 19:14:27] absl Connecting to: ws://127.0.0.1:41359/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 41359 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-u2rd4pai/'
+Starting up...
+Startup Phase 1 complete
+[INFO 19:14:28] absl Connecting to: ws://127.0.0.1:41359/sc2api, attempt: 1, running: True
+[INFO 19:14:29] absl Connecting to: ws://127.0.0.1:41359/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 19:14:30] absl Connecting to: ws://127.0.0.1:41359/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:41359
+Startup Phase 3 complete. Ready for commands.
+[INFO 19:14:31] absl Connecting to: ws://127.0.0.1:41359/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:59312 accepted
+ReadyHandler: 127.0.0.1:59312 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 19:15:08] my_main t_env: 1901325 / 2050000
+[INFO 19:15:08] my_main Estimated time left: 1 hours, 27 minutes, 8 seconds. Time passed: 17 hours, 18 minutes, 50 seconds
+[INFO 19:18:14] my_main Recent Stats | t_env:    1901325 | Episode:    30511
+battle_won_mean:           0.8695	dead_allies_mean:          3.8265	dead_enemies_mean:         8.6117	ep_length_mean:           75.1576
+epsilon:                   0.0500	grad_norm:                20.5538	loss:                      1.1727	q_taken_mean:              5.0297
+return_mean:              19.6501	return_std:                1.8770	target_mean:               5.0288	td_error_abs:              0.7326
+test_battle_won_mean:      0.9680	test_dead_allies_mean:     2.6200	test_dead_enemies_mean:    8.9360	test_ep_length_mean:      71.5180
+test_return_mean:         20.1784	test_return_std:           0.6497	
+[INFO 19:43:58] my_main t_env: 1951338 / 2050000
+[INFO 19:43:58] my_main Estimated time left: 56 minutes, 52 seconds. Time passed: 17 hours, 47 minutes, 40 seconds
+[INFO 19:47:10] my_main Recent Stats | t_env:    1951338 | Episode:    31177
+battle_won_mean:           0.7763	dead_allies_mean:          4.2213	dead_enemies_mean:         8.3702	ep_length_mean:           75.1121
+epsilon:                   0.0500	grad_norm:                34.7025	loss:                      1.0756	q_taken_mean:              4.9128
+return_mean:              19.1916	return_std:                2.2895	target_mean:               4.9246	td_error_abs:              0.7215
+test_battle_won_mean:      0.9400	test_dead_allies_mean:     2.8780	test_dead_enemies_mean:    8.8660	test_ep_length_mean:      71.8700
+test_return_mean:         20.0566	test_return_std:           0.9044	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:59312 disconnected
+[INFO 19:47:12] absl Shutdown gracefully.
+[INFO 19:47:12] absl Shutdown with return code: -15
+[INFO 19:47:12] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 35427 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-vybhwtb0/
+[INFO 19:47:12] absl Connecting to: ws://127.0.0.1:35427/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 35427 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-vybhwtb0/'
+Starting up...
+Startup Phase 1 complete
+[INFO 19:47:13] absl Connecting to: ws://127.0.0.1:35427/sc2api, attempt: 1, running: True
+[INFO 19:47:14] absl Connecting to: ws://127.0.0.1:35427/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 19:47:15] absl Connecting to: ws://127.0.0.1:35427/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:35427
+Startup Phase 3 complete. Ready for commands.
+[INFO 19:47:16] absl Connecting to: ws://127.0.0.1:35427/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:49632 accepted
+ReadyHandler: 127.0.0.1:49632 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+[INFO 20:13:18] my_main t_env: 2001379 / 2050000
+[INFO 20:13:18] my_main Estimated time left: 28 minutes, 30 seconds. Time passed: 18 hours, 17 minutes, 0 seconds
+[INFO 20:15:54] my_main Recent Stats | t_env:    2001379 | Episode:    31855
+battle_won_mean:           0.6951	dead_allies_mean:          4.7625	dead_enemies_mean:         7.9673	ep_length_mean:           73.9851
+epsilon:                   0.0500	grad_norm:                37.4740	loss:                      0.8548	q_taken_mean:              4.9670
+return_mean:              18.5644	return_std:                2.8478	target_mean:               4.9386	td_error_abs:              0.6484
+test_battle_won_mean:      0.9240	test_dead_allies_mean:     3.0400	test_dead_enemies_mean:    8.8100	test_ep_length_mean:      71.9060
+test_return_mean:         19.9665	test_return_std:           1.0790	
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:49632 disconnected
+[INFO 20:20:27] absl Shutdown gracefully.
+[INFO 20:20:27] absl Shutdown with return code: -15
+[INFO 20:20:27] absl Launching SC2: /root/lyba/StarCraftII/Versions/Base75689/SC2_x64 -listen 127.0.0.1 -port 33131 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-znro_kpc/
+[INFO 20:20:27] absl Connecting to: ws://127.0.0.1:33131/sc2api, attempt: 0, running: True
+Version: B75689 (SC2.4.10)
+Build: Aug 12 2019 17:16:57
+Command Line: '"/root/lyba/StarCraftII/Versions/Base75689/SC2_x64" -listen 127.0.0.1 -port 33131 -dataDir /root/lyba/StarCraftII/ -tempDir /tmp/sc-znro_kpc/'
+Starting up...
+Startup Phase 1 complete
+[INFO 20:20:28] absl Connecting to: ws://127.0.0.1:33131/sc2api, attempt: 1, running: True
+[INFO 20:20:29] absl Connecting to: ws://127.0.0.1:33131/sc2api, attempt: 2, running: True
+Startup Phase 2 complete
+Creating stub renderer...
+[INFO 20:20:30] absl Connecting to: ws://127.0.0.1:33131/sc2api, attempt: 3, running: True
+Listening on: 127.0.0.1:33131
+Startup Phase 3 complete. Ready for commands.
+[INFO 20:20:31] absl Connecting to: ws://127.0.0.1:33131/sc2api, attempt: 4, running: True
+ConnectHandler: Request from 127.0.0.1:56052 accepted
+ReadyHandler: 127.0.0.1:56052 ready
+Requesting to join a single player game
+Configuring interface options
+Configure: raw interface enabled
+Configure: feature layer interface disabled
+Configure: score interface disabled
+Configure: render interface disabled
+Launching next game.
+Next launch phase started: 2
+Next launch phase started: 3
+Next launch phase started: 4
+Next launch phase started: 5
+Next launch phase started: 6
+Next launch phase started: 7
+Next launch phase started: 8
+Game has started.
+Using default stable ids, none found at: /root/lyba/StarCraftII/stableid.json
+Successfully loaded stable ids: GameData\stableid.json
+Sending ResponseJoinGame
+RequestQuit command received.
+Closing Application...
+DataHandler: unable to parse websocket frame.
+CloseHandler: 127.0.0.1:56052 disconnected
+[INFO 20:41:54] absl Shutdown gracefully.
+[INFO 20:41:54] absl Shutdown with return code: -15
+[INFO 20:41:54] my_main Finished Training
+Exiting Main
+Stopping all threads
+Thread Thread-1 is alive! Is daemon: False
+Thread joined
+Exiting script
+[DEBUG 20:41:56] my_main Finished after 18:45:44.
+[INFO 20:41:56] pymarl Completed after 18:45:44
+[DEBUG 20:41:56] pymarl Stopping Heartbeat

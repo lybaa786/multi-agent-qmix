@@ -1,0 +1,13 @@
+log,last5_win_rate
+log_pos05_s1_3s5z_vs_3s6z.txt,0.855
+log_pos05_s1_5m_vs_6m.txt,0.152
+log_pos05_s1_protoss_5_vs_5.txt,0.415
+log_pos05_s2_3s5z_vs_3s6z.txt,0.950
+log_pos05_s2_5m_vs_6m.txt,0.404
+log_pos05_s2_protoss_5_vs_5.txt,0.414
+log_shaped_s2_3s5z_vs_3s6z.txt,0.928
+log_shaped_s2_5m_vs_6m.txt,0.234
+log_shaped_s2_protoss_5_vs_5.txt,0.430
+log_tuned_s2_3s5z_vs_3s6z.txt,0.859
+log_tuned_s2_5m_vs_6m.txt,0.241
+log_tuned_s2_protoss_5_vs_5.txt,0.452

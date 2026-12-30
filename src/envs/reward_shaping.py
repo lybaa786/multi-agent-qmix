@@ -12,6 +12,19 @@ Here Phi = beta * (my team's health share - enemy team's health share).
 - When the episode ends, Phi(next state) is set to 0, so the best strategy
   stays the same as without shaping (this is what "potential-based" guarantees).
 - beta = 0 turns shaping off, so the code gives exactly the normal reward.
+
+Positive-only version (positive_only=True):
+
+    F = max(0, Phi(next state) - Phi(state))
+
+- The agents get a bonus when their health lead grows, and 0 when it shrinks,
+  so the extra reward is never negative.
+- Phi is NOT set to 0 at the end here. Otherwise a team that loses badly
+  (Phi below 0) would get a bonus for losing.
+- gamma is not used here. Otherwise a team that is behind would get a tiny
+  bonus every step for doing nothing.
+- This version is no longer potential-based, so the "best strategy stays the
+  same" guarantee does not hold.
 """
 
 
@@ -26,9 +39,10 @@ def _health_share(units):
 
 
 class PotentialShaper:
-    def __init__(self, beta=0.0, gamma=0.99):
+    def __init__(self, beta=0.0, gamma=0.99, positive_only=False):
         self.beta = float(beta)
         self.gamma = float(gamma)
+        self.positive_only = bool(positive_only)
         self.last_phi = 0.0
 
     def potential(self, sc2_env):
@@ -45,6 +59,11 @@ class PotentialShaper:
         """Return the normal reward plus the shaping bonus F."""
         if self.beta == 0:
             return reward
+        if self.positive_only:
+            next_phi = self.potential(sc2_env)
+            bonus = max(0.0, next_phi - self.last_phi)
+            self.last_phi = next_phi
+            return reward + bonus
         next_phi = 0.0 if terminated else self.potential(sc2_env)
         bonus = self.gamma * next_phi - self.last_phi
         self.last_phi = next_phi

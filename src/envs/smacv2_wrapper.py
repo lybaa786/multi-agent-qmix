@@ -28,6 +28,7 @@ class SMACv2Wrapper(MultiAgentEnv):
         self.shaper = PotentialShaper(
             beta=kwargs.pop("shaping_beta", 0.0),
             gamma=kwargs.pop("shaping_gamma", 0.99),
+            positive_only=kwargs.pop("shaping_positive_only", False),
         )
         self.env = load_scenario(map_name, seed=seed, **kwargs)
         self.episode_limit = self.env.episode_limit
